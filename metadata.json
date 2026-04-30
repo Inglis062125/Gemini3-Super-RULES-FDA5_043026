@@ -1,0 +1,10 @@
+{
+  "name": "Remix: ReguSmart TFDA Agent-043026",
+  "description": "Intelligent TFDA regulatory audit rule library and AI-powered document management system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "AI-powered regulatory analysis",
+    "PDF processing",
+    "JSON ruleset management"
+  ]
+}
